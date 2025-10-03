@@ -1,1 +1,1 @@
-# Weighted-Uniform-Strings-ALGO
+# Weighted-Uniform-Strings-ALGO.This implementation calculates all possible uniform substring weights by tracking consecutive identical characters, stores them in a HashSet for O(1) lookups, then checks each query against the valid weights, efficiently solving the problem in O(n + m) time complexity where n is string length and m is queries count.
